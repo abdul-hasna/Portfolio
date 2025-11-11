@@ -1,0 +1,41 @@
+.navigation_bar {
+    background-color: rgb(88, 51, 102);
+    color: #b31d1d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+
+
+.nav {
+    list-style-type: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav a {
+    color: #b31d1d;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+body {
+    background-image: url('thug_cat.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+.content {
+    padding: 20px;
+    color: white;
+}
