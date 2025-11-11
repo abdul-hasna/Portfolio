@@ -39,3 +39,21 @@ body {
     padding: 20px;
     color: white;
 }
+
+.about-link {
+    position: relative;    
+}
+
+.about-link img{
+    display: none;
+    position: absolute;
+    top: 20px;
+    width: 200px;
+    border-radius: 8px;
+    border: 2px solid #333;
+    left: -50px;
+}
+
+.about-link:hover img {
+    display: block;
+}
